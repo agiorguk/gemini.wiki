@@ -9,6 +9,7 @@ This was our first meeting using the GitHub repository to drive the agenda. Pete
 * We will use meetings to agree resolutions that appear to have emerged in comments; these issues will be in the "For review" column.
 * We will use meetings to agree that an implementation does in fact close an issue; at that point, a closed issue will be removed from the project.
 * Our process & policy will emerge over the next few months through working on some issues. We will document discussion on versioning & release rules at https://github.com/agiorguk/gemini/issues/27 and create a document from it at some time.
+* we agreed that it had been right to resolve, publish, and close one issue; we agreed the solution to two others; discussed one other (without agreeing the solution), and raised a new one.
 * we should be able to create a change log for a release (or perhaps even between releases?) automatically from GitHub; needs some investigation
 * our rule for deciding when to release will emerge from experience
 * @Peter to issue a Doodle poll for a next meeting in the first few days of June
