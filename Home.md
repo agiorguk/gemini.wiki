@@ -1,6 +1,18 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021
 
+## 2021-05-18
+Present: Peter Parslow, Sean Gaffney, James Reid, Jo Cook, James Passmore
+Apologies: Rob Walker
+This was our first meeting using the GitHub repository to drive the agenda. Peter introduced the columns in the project board, which have cards to describe what they are for. We agreed that not all resolved issues need to wait for a release, and that https://github.com/agiorguk/gemini/issues/9 is a good example (so Peter was right to publish it & close the issue).
+
+* We will use meetings to agree resolutions that appear to have emerged in comments; these issues will be in the "For review" column.
+* We will use meetings to agree that an implementation does in fact close an issue; at that point, a closed issue will be removed from the project.
+* Our process & policy will emerge over the next few months through working on some issues. We will document discussion on versioning & release rules at https://github.com/agiorguk/gemini/issues/27 and create a document from it at some time.
+* we should be able to create a change log for a release (or perhaps even between releases?) automatically from GitHub; needs some investigation
+* our rule for deciding when to release will emerge from experience
+* @Peter to issue a Doodle poll for a next meeting in the first few days of June
+
 ## 2021-03-25
 Present: Peter Parslow, Sean Gaffney, James Reid, Jo Cook, Rob Walker
 
