@@ -2,8 +2,10 @@
 from March 2021
 
 ## 2021-05-18
-Present: Peter Parslow, Sean Gaffney, James Reid, Jo Cook, James Passmore
+Present: Peter Parslow, Sean Gaffney, James Reid, Jo Cook, James Passmore, Edd Lewis
+
 Apologies: Rob Walker
+
 This was our first meeting using the GitHub repository to drive the agenda. Peter introduced the columns in the project board, which have cards to describe what they are for. We agreed that not all resolved issues need to wait for a release, and that https://github.com/agiorguk/gemini/issues/9 is a good example (so Peter was right to publish it & close the issue).
 
 * We will use meetings to agree resolutions that appear to have emerged in comments; these issues will be in the "For review" column.
