@@ -1,6 +1,10 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021
 
+## 2021-06-02
+
+Apologies: Sean Gaffney
+
 ## 2021-05-18
 Present: Peter Parslow, Sean Gaffney, James Reid, Jo Cook, James Passmore, Edd Lewis
 
