@@ -2,8 +2,15 @@
 from March 2021
 
 ## 2021-06-02
+Present: Peter Parslow, James Reid, Edd Lewis, 
+Apologies: Sean Gaffney, Jo Cook, James Passmore
 
-Apologies: Sean Gaffney
+* we confirmed the changes for three issues, meaning that Peter has two HTML & one 'tracked changes' document to send to AGI's web team. These are in the "Pending release" column of the project. Note: this will result in the GEMINI 2.3 version date moving to 'now', and relevant entries shall be made in the change log.
+* we agreed to close two issues with no change (there are for now in the "For closure" column of the project)
+* we agreed solutions to two other issues, which are now in the "to implement" column. Peter to make the changes & release them with the others
+* we briefly discussed one other, but could not proceed (assigned now to Jo)
+* we discussed another and moved it back from "for review" to "under discussion".
+* we'll meet again next week. Peter to book, from the preferences on the Doodle poll
 
 ## 2021-05-18
 Present: Peter Parslow, Sean Gaffney, James Reid, Jo Cook, James Passmore, Edd Lewis
