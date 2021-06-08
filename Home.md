@@ -1,8 +1,23 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021
 
+## 2021-06-08
+Present: Peter Parslow, Sean Gaffney, Jo Cook, James Reid, Edd Lewis
+Apologies: 
+
+* issues pending closure - two closed issues were removed from the project
+* issues pending release
+#31 proposed new page: not consistent between "UK GEMINI" and "GEMINI". Should 
+* issues for review:
+#25 - Jo to look, and Sean to look at MEDIN Schematron (for interest)
+Others resolved & moved to "to implement"
+
+Note we have 1 in "for review", 6 in "to implement" (one of which should wait for a bundled release), 2 in "pending release", awaiting the next five.
+
+Further discussion on #27
+
 ## 2021-06-02
-Present: Peter Parslow, James Reid, Edd Lewis, 
+Present: Peter Parslow, James Reid, Edd Lewis 
 Apologies: Sean Gaffney, Jo Cook, James Passmore
 
 * we confirmed the changes for three issues, meaning that Peter has two HTML & one 'tracked changes' document to send to AGI's web team. These are in the "Pending release" column of the project. Note: this will result in the GEMINI 2.3 version date moving to 'now', and relevant entries shall be made in the change log.
