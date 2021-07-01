@@ -1,6 +1,22 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021
 
+## 2021-07-01
+Present: Peter Parslow, James Reid, James Passmore, 
+Apologies: Jo Cook, John Tate
+
+Peter explained the use he'd made of the "For closure" column (sent to AGI, waiting for them to publish) and the new "bundle" tag (i.e. where the fix should be bundled into a release, e.g. because it would require software change. We agreed to rename this to "release", and introduce a "immediate" tag for issues that can be implemented immediately.
+
+We reviewed the discussion & agreed the implementation for #18, #19, #28, #57, #60, all of which can be implemented for immediate release. 
+
+We discussed #3 and consider it can be closed with no change; action Sean (as initiator) to confirm (or say why not)
+
+We discussed #12 and actioned James to draft a flow chart & Peter to ask how that could be emebedded.
+
+We discussed #16 inconclusively.
+
+Peter to book fortnightly meetings at this time (3pm Thursdays).
+
 ## 2021-06-08
 Present: Peter Parslow, Sean Gaffney, Jo Cook, James Reid, Edd Lewis
 Apologies: 
