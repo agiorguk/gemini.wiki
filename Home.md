@@ -1,6 +1,20 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021
 
+## 2021-07-16
+Present: Peter Parslow, Sean Gaffney, Jo Cook
+Apologies: James Reid, Edd Lewis
+
+Agreed to rename the project's "For closure" column to clarify the role it plays in comparison to GitHub "closed" status.
+
+BlueStar, AGI's web support team, have requested payment for changes; AGI Council will be discussing this on Tuesday 20th, as part of a wider concern that their current contract does not support sufficient flexibility of the website. After that we will know more. One possibility would be to host GEMINI content off site (e.g. on GitHub), but it is part of a wider question. Raise an issue for this - the overall management of GEMINI pages - to provide a space to track the conversation.
+
+issue #25: close, open a new issue on the use cases of ISO 19139 metadata for e.g. feature instances (& the questions of multiple hierarchyLevels in one file).
+
+issue #12: we feel the diagram is incomplete. Peter to propose a fuller one
+
+issue #28: we agreed changes to a number of things that are wrong with the description of this element (Domain, Guidance, Comments, description of encoding example). Move to "To implement".
+
 ## 2021-07-01
 Present: Peter Parslow, James Reid, James Passmore, 
 Apologies: Jo Cook, John Tate
