@@ -1,6 +1,9 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021
 
+## 2021-07-29
+Apologies: Edd Lewis
+
 ## 2021-07-16
 Present: Peter Parslow, Sean Gaffney, Jo Cook
 Apologies: James Reid, Edd Lewis
