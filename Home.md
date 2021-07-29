@@ -2,7 +2,25 @@
 from March 2021
 
 ## 2021-07-29
+Present: Peter Parslow, Sean Gaffney, Simon Roberts, Jo Cook, 
 Apologies: Edd Lewis
+
+Introducing Simon Roberts of Improvement Service (Scottish local authorities)
+
+Jo reported that AGI Council support the idea of moving some or all of the GEMINI pages to GitHub (for management & publication). AGI Council require a written description of our control/publication process. They don't need an exact match of style, but want it recognisably AGI. The GEMINI pages are among the most visited pages of the AGI site. Suggestion: move the "element" pages. 
+
+Simplest: pages exist as markdown, in a "documentation" branch in the repository - commit to a "published" branch. We need to agree how to handle the code changes. But this doesn't handle the shared content bit across dataset/service/summary pages.
+
+A bit more complex: use "read the docs" - Jo think this can handle common text blocks. May be more tricky 
+
+To do: work through the page hierarchy (web) and decide which ones move. 
+Action: Peter to upload the 'web' picture & initiate discussion.
+Action: Jo put up a starter document on our change / publish process
+
+Issue #12: Peter to tweak diagram; Jo to suggest words.
+Issue #29: some discussion & progress
+
+Scotland has a well used planning data system, called "uniform" from IDOX. It would be good to get them involved / aware. Simon will sow seeds on data standards as requirements in the planning system.
 
 ## 2021-07-16
 Present: Peter Parslow, Sean Gaffney, Jo Cook
