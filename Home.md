@@ -1,8 +1,26 @@
 # GEMINI Working Group meeting notes & actions
-from March 2021
+from March 2021 onwards
+
+## 2021-08-16
+Present: Peter Parslow, Simon Roberts, Edd Lewis, 
+
+1. update on AGI Council & amending content on the website (Jo)
+2. how to manage the content on GitHub (Edd)
+
+Following an approach that OGC use to publish standards from GitHub, he has the static pages converted to Markdown from which he can generate very plain HTML - with no styling. Needs some more work on 'build' from Markdown to styles.
+
+Perhaps more importantly, how to produce two pages with a lot of common content? "Docsy" should support this. There are other possible systems. We believe Jo has experience too.
+
+Peter to ask Gobe what OGC use.
+
+Some discussion of issues:
+#3 Sean to continue and to group the changes into 'easy' and 'requires discussion'
+#12 further work required to make it actually user friendly - a new action on Peter
+#29 need others to confirm whether it is actually non-breaking
+#30 some further thought will be needed
 
 ## 2021-07-29
-Present: Peter Parslow, Sean Gaffney, Simon Roberts, Jo Cook, 
+Present: Peter Parslow, Sean Gaffney, Simon Roberts, Jo Cook
 Apologies: Edd Lewis
 
 Introducing Simon Roberts of Improvement Service (Scottish local authorities)
