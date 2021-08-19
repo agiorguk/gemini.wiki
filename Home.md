@@ -1,6 +1,9 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2021-08-26
+Apologies: Jo Cook
+
 ## 2021-08-16
 Present: Peter Parslow, Simon Roberts, Edd Lewis
 Apologies: Jo Cook
