@@ -2,9 +2,10 @@
 from March 2021 onwards
 
 ## 2021-08-16
-Present: Peter Parslow, Simon Roberts, Edd Lewis, 
+Present: Peter Parslow, Simon Roberts, Edd Lewis
+Apologies: Jo Cook
 
-1. update on AGI Council & amending content on the website (Jo)
+DELETE 1. update on AGI Council & amending content on the website (Jo)
 2. how to manage the content on GitHub (Edd)
 
 Following an approach that OGC use to publish standards from GitHub, he has the static pages converted to Markdown from which he can generate very plain HTML - with no styling. Needs some more work on 'build' from Markdown to styles.
