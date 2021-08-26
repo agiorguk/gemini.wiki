@@ -2,7 +2,10 @@
 from March 2021 onwards
 
 ## 2021-08-26
-Apologies: Jo Cook
+Present: Peter Parslow, Simon Roberts (briefly), Edd Lewis
+Apologies: Jo Cook, Sean Gaffney, Simon Roberts
+
+Brief discussion on Peter's contribution to https://github.com/agiorguk/gemini/issues/64. We need to get more members to interact there and/or attend.
 
 ## 2021-08-16
 Present: Peter Parslow, Simon Roberts, Edd Lewis
