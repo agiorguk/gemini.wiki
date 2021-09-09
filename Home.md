@@ -2,7 +2,7 @@
 from March 2021 onwards
 
 ## 2021-09-09
-Present: Peter Parslow, Sean Gaffney
+Present: Peter Parslow, Sean Gaffney, James Reid. Then James Passmore after we'd finished.
 Apologies: Jo Cook, Edd Lewis
 
 Edd reports:
@@ -12,7 +12,7 @@ I haven’t yet managed to get it to deploy to GitHub Pages automatically"
 
 Brief discussion: 
 * the fact that we'd like to get back to actually improving GEMINI! We don't really feel that deciding/selecting a publication process is "our job"
-* possible pros & cons of Metanorm and 'native HTML' publication
+* possible pros & cons of Metanorma and 'native HTML' publication
 * the list of GEMINI pages at https://github.com/agiorguk/gemini/blob/main/resources/Readme.md
 * we need to push for agreement of a quorum: perhaps four? But we haven't had four people at a meeting since late July.
 * Peter will close https://doodle.com/poll/vb6wq3ckxtpip7g8 this afternoon; Sean now can't make 7th October; James would prefer not the afternoon of 7th
