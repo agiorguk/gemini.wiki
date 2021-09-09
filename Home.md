@@ -2,7 +2,21 @@
 from March 2021 onwards
 
 ## 2021-09-09
-Apologies: Jo Cook
+Present: Peter Parslow, Sean Gaffney
+Apologies: Jo Cook, Edd Lewis
+
+Edd reports:
+"Metanorma does work quite nicely & I personally like the idea of using common tooling with OGC/ISO 
+
+I haven’t yet managed to get it to deploy to GitHub Pages automatically"
+
+Brief discussion: 
+* the fact that we'd like to get back to actually improving GEMINI! We don't really feel that deciding/selecting a publication process is "our job"
+* possible pros & cons of Metanorm and 'native HTML' publication
+* the list of GEMINI pages at https://github.com/agiorguk/gemini/blob/main/resources/Readme.md
+* we need to push for agreement of a quorum: perhaps four? But we haven't had four people at a meeting since late July.
+* Peter will close https://doodle.com/poll/vb6wq3ckxtpip7g8 this afternoon; Sean now can't make 7th October; James would prefer not the afternoon of 7th
+
 ## 2021-08-26
 Present: Peter Parslow, Simon Roberts (briefly), Edd Lewis
 Apologies: Jo Cook, Sean Gaffney, Simon Roberts
