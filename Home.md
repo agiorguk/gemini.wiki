@@ -1,6 +1,28 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2021-10-06
+Present: Peter Parslow, Sean Gaffney, James Reid, Edd Lewis, James Passmore, 
+Apologies: Jo Cook (leave)
+
+Metanorma: needs a style template set up first, which is often contracted to the organisation (but is documented). We don't know if it supports our 'common content'/styling requirement. 
+
+GitHub Pages (Jekyll static pages): 
+
+Write in ASCII Doc leaves options for publishing using Metanorma or others. Internally, Metanorma uses XML, but it can take ASCII Doc (& others) as input.
+
+Should consider:
+* one off skills/work to get from where we are to where we want to be
+* the skills required to then maintain the document, however marked up
+* the tool for publishing from that
+
+We discussed the pros & cons of maintaining the content in AsciiDoc or HTML, but still don't consider we are equipped to make a call. James P urged us to remember that so long as the change from the current system is lossless, the choice of approach is not a 'for ever' decision.
+
+WG members to look at https://github.com/agiorguk/gemini/blob/main/resources/Readme.md
+
+### AOB
+Sean encouraged us to look at his two issues, at least to advise MEDIN: #68 and #69
+
 ## 2021-09-09
 Present: Peter Parslow, Sean Gaffney, James Reid. Then James Passmore after we'd finished.
 Apologies: Jo Cook, Edd Lewis
