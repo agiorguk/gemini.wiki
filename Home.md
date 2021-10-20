@@ -1,6 +1,15 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2021-10-22
+Apologies: James Reid
+
+**Agenda**:
+
+Main aim: decide how to manage / publish the GEMINI content / pages using GitHub.
+
+Other item: possibility of a "UK Standards Meet-up/Webinar"? (Jo)
+
 ## 2021-10-06
 Present: Peter Parslow, Sean Gaffney, James Reid, Edd Lewis, James Passmore, 
 Apologies: Jo Cook (leave)
