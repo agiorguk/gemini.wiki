@@ -2,6 +2,7 @@
 from March 2021 onwards
 
 ## 2021-10-22
+Present: Peter Parslow, Jo Cook, Sean Gaffney
 Apologies: James Reid
 
 **Agenda**:
@@ -9,6 +10,11 @@ Apologies: James Reid
 Main aim: decide how to manage / publish the GEMINI content / pages using GitHub.
 
 Other item: possibility of a "UK Standards Meet-up/Webinar"? (Jo)
+
+**Notes**
+Jo happy to put a bit of time in to translating current pages to work as input to Metanorma, in order to discover how we can handle the common content & any other complexities. Metanorma would have the advantage of enabling production of a PDF version of (some of) GEMINI.
+
+Next meeting: 12th November
 
 ## 2021-10-06
 Present: Peter Parslow, Sean Gaffney, James Reid, Edd Lewis, James Passmore, 
