@@ -1,6 +1,17 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2021-11-12
+Present: Peter Parslow, James Reid, Jo Cook, Sean Gaffney
+
+Jo reported that getting started with Metanorma is pretty straight forward (Docker image). Loading simple HTML files - after converting them to ASCII Doc  - was straight forward (tried two tools). You can then apply "flavours" (e.g. ISO style standard, OGC style standard) - those worked well. We'd need to create our own "AGI flavour" (either using YAML or Ruby) - YAML took a lot of effort to get any result, and hit a Ruby error (which she thinks can be avoided/fixed). So she thinks it should be reasonably OK to make it "look AGI like". When we have a Docker image with our flavour, we could hook it up to a GitHub action.
+
+We could handle our common content (service / dataset) in a "pre-Metanorma" step processing something to generate the three ASCII doc files.
+
+Peter will investigate ASCII Doc "include files"? or transforming from our XML content?
+
+Jo will continue (after late November), and share what she has achieved then.
+
 ## 2021-10-22
 Present: Peter Parslow, Jo Cook, Sean Gaffney
 Apologies: James Reid
