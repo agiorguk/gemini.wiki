@@ -25,3 +25,10 @@ metanorma compile -t generic \
 -x html {yourfile}.adoc
 ```
 
+### Troubleshooting
+
+Errors and warning messages will be output to the command line, along with a `.err` file inside the `metanorma` directory. 
+
+### Output
+
+The output html and xml files will also be in the `metanorma` directory.
