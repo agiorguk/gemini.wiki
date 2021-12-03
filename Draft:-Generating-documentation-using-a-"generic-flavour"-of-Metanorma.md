@@ -5,7 +5,7 @@
 
 ## Setup
 
-* Refer to https://github.com/agiorguk/gemini/wiki/Notes-on-testing-metanorma for advice on generating the asciidoc files if necessary
+* Refer to https://github.com/agiorguk/gemini/wiki/Notes-on-testing-metanorma for advice on generating the asciidoc files if necessary (noting in particular the requirement for the ` :customize: metanorma.yml` statement under the title, where the leading space is important).
 * Move the asciidoc files that you wish to convert into the `metanorma` directory.
 * Make any changes that you wish to make in `metanorma\metanorma.yml` (see https://www.metanorma.org/builder/topics/simple-adoption/ for reference)
 * Whatever else you do, don't move/rename/delete the three css files in that directory unless you change the volume mount parameters (`-v`) in the docker command below
