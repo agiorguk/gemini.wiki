@@ -10,6 +10,14 @@
 * Make any changes that you wish to make in `metanorma\metanorma.yml` (see https://www.metanorma.org/builder/topics/simple-adoption/ for reference)
 * Whatever else you do, don't move/rename/delete the three css files in that directory unless you change the volume mount parameters (`-v`) in the docker command below
 
+## Conversion to asciidoc
+
+You can use the docker image for pandoc as follows, substituting your input filename in place of `{inputfile}`:
+```
+docker run --rm --volume "$(pwd):/data" --user $(id -u):$(id -g) pandoc/core {inputfile} -o {inputfile}.adoc
+```
+Then copy `{inputfile}.adoc` to the `metanorma` directory to follow the instructions below.
+
 ## Running
 
 Run the following docker command from inside the `metanorma` directory, substituting the filename in place of `{yourfile}`:
@@ -18,8 +26,8 @@ Run the following docker command from inside the `metanorma` directory, substitu
 docker run -it \
 -v "$(pwd)":/metanorma/ \
 -v generic.css:/usr/local/bundle/gems/metanorma-generic-1.11.1/lib/isodoc/generic/html/generic.css \
--v wordstyle.css:/usr/local/bundle/gems/metanorma-generic-1.11.1/lib/isodoc/generic/html/generic.css \
--v htmlstyle.css:/usr/local/bundle/gems/metanorma-generic-1.11.1/lib/isodoc/generic/html/generic.css \
+-v wordstyle.css:/usr/local/bundle/gems/metanorma-generic-1.11.1/lib/isodoc/generic/html/wordstyle.css \
+-v htmlstyle.css:/usr/local/bundle/gems/metanorma-generic-1.11.1/lib/isodoc/generic/html/htmlstyle.css \
 -w /metanorma metanorma/mn:latest \
 metanorma compile -t generic \
 -x html {yourfile}.adoc
