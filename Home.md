@@ -1,6 +1,9 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## April 2022
+Doodle poll for meeting: https://doodle.com/meeting/organize/id/yb8RYwLe
+
 ## 2021-11-12
 Present: Peter Parslow, James Reid, Jo Cook, Sean Gaffney
 
