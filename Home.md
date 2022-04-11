@@ -1,8 +1,23 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
-## April 2022
-Doodle poll for meeting: https://doodle.com/meeting/organize/id/yb8RYwLe
+## 2022-04-11
+Present: Peter Parslow, Jo Cook, James Reid, James Passmore, Colm Walsh
+
+Jo presented what she has achieved using AsciiDoctor (rather than Metanorma), viewable at https://github.com/archaeogeek/gemini. This ticks various boxes for us: 
+* include files allow common management of common text, at any level
+* attributes also support some of the commonality
+* .adoc files are fairly easy to understand, so a wider group of members will be able to process changes in comparison to the current large XML document
+* fragmenting the elements into separate .adoc files looks useful
+* even the Docker / AsciiDoctor GitHub action is a more widely understood technology than the XSLT & send HTML to AGI approach
+
+We agree to complete the technical switch using the currently published content, and then make changes equivalent to the 'pending' changes already processed into HTML files sent to AGI. We expect AGI to create redirects for each of the pages from their current addresses to addresses on GitHub "pages".
+
+Jo will continue to work on the CSS styling (Peter available to help) aiming to get colours & fonts consistent (even though they aren't at the moment!) and acceptable to AGI Council. She will then ask them what else (of the current page layout) they would like us to duplicate/impersonate.
+
+Jo will have a think about how to manage releases; we agreed that some changes need to be batched into releases, whilst others can be immediate. We therefore need some mechanism to achieve this.
+
+We'll meet again when the styling is presentable to Council and to discuss any changes we'll need to make to our workflow.
 
 ## 2021-11-12
 Present: Peter Parslow, James Reid, Jo Cook, Sean Gaffney
