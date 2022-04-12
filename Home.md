@@ -2,7 +2,7 @@
 from March 2021 onwards
 
 ## 2022-04-11
-Present: Peter Parslow, Jo Cook, James Reid, James Passmore, Colm Walsh
+Present: Peter Parslow, Jo Cook (archaeogeek), James Reid, James Passmore (nmtoken), Colm Walsh (coalsh)
 
 Jo presented what she has achieved using AsciiDoctor (rather than Metanorma), viewable at https://github.com/archaeogeek/gemini. This ticks various boxes for us: 
 * include files allow common management of common text, at any level
