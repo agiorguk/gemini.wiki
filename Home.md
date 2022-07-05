@@ -1,6 +1,9 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2022-07-08
+Apologies: Simon Roberts
+
 ## 2022-04-11
 Present: Peter Parslow, Jo Cook (archaeogeek), James Reid, James Passmore (nmtoken), Colm Walsh (coalsh)
 
