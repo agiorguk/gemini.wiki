@@ -2,7 +2,12 @@
 from March 2021 onwards
 
 ## 2022-07-08
+Present: Jo Cook, Peter Parslow, Colm Walsh, James Reid, Edd Lewis tried a few times to join but had technical issues
 Apologies: Simon Roberts
+
+* Jo showed what she has done to migrate the GEMINI content to https://agiorguk.github.io/gemini/.
+* Jo (& Peter) will have another look at styling it more like AGI. (Thanks to James P for his suggestions)
+* Jo will draft a process to document the balance of openness and control that we need
 
 ## 2022-04-11
 Present: Peter Parslow, Jo Cook (archaeogeek), James Reid, James Passmore (nmtoken), Colm Walsh (coalsh)
