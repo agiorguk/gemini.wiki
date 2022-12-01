@@ -9,11 +9,14 @@ Apologies: James Passmore
 First:
 * Jo showed the work she'd done in her own GitHub repositories to show that we can have two separate flow lines for "dev" and "live". This would allow us to trial fixes/changes and then set them live when the group agrees
 * We agreed that this approach is great
+
 ACTION: Jo to migrate it across to two repositories within the agiorguk GitHub
 
 * We can then work a bit more on styling to make it acceptable to AGI Council
 * In parallel, we will check each of the migrated pages to ensure the content is the same as the currently published content
+
 ACTION: Jo to create issues/tasks/GitHub project to manage this checking
+
 ACTION: Once created, all members to check some pages!
 
 Second:
