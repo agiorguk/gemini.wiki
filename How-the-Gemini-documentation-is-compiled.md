@@ -72,6 +72,24 @@ It will take a few minutes for the github action to run, but then your changes s
 The live (main) branch is protected from accidental commits. To push changes to it, you need to submit a pull request from the dev branch that will need to be reviewed by another member of the team before it can be merged. You can assign a reviewer as part of the submission process.
 (To be completed)
 
+## Information on security keys used in GitHub actions
+
+Since it's not possible to re-use deploy keys, there are different ways of authenticating the live and dev workflows:
+
+### Live
+
+* Uses a deploy key referenced as "secrets.ACTIONS_DEPLOY_KEY"
+* Uses an ssh private/public key pair
+* See repository settings -> deploy keys for the public key and repository settings -> secrets and variables setting for the private key
+
+### Dev
+
+* Uses a personal access token referenced as "secrets.API_TOKEN_GITHUB"
+* API tokens are generated in a user's personal profile -> settings -> developer settings -> personal access tokens (classic)
+* Generate one without an expiry date!
+* See repository settings -> secrets and variables
+
+
 
 
 
