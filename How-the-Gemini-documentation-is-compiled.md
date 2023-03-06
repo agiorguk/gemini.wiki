@@ -67,6 +67,10 @@ When you have finished making your changes and have previewed them to ensure the
 
 It will take a few minutes for the github action to run, but then your changes should be visible at https://agiorguk.github.io/gemini-dev/
 
+## Styling
+
+The global styling is included in the css, then the text is marked up to show the elements that need styling. There's a good reference to the syntax at https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/ otherwise have a look at the raw version of a page like https://raw.githubusercontent.com/agiorguk/gemini/dev/docs/partials/keyword.asciidoc to see the markup conventions that we're using in this repository.
+
 ## Reconciling the live branch from the dev branch
 
 The live (main) branch is protected from accidental commits. To push changes to it, you need to submit a pull request from the dev branch that will need to be reviewed by another member of the team before it can be merged. You can assign a reviewer as part of the submission process.
