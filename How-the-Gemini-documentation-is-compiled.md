@@ -8,9 +8,9 @@ The html is served using github pages, as follows:
 
 The file structure within the docs folder is as follows:
 
-* Root docs folder: contains the main asciidoc (or adoc) files
+* Root docs folder: contains the main .asciidoc (or .adoc) files
 * snippets: contains the xml snippets used for code examples
-* partials: contains the documentation for individual elements that is used to generate the overall datasets and services pages
+* partials: contains the pages for individual elements that are used to generate the overall datasets and services pages
 * includes: contains a global asciidoc configuration file (note there's an includes sub-folder in the partials folder too, for more specific configuration)
 * assets: contains fonts and css
 
