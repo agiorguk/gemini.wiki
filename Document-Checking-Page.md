@@ -2,8 +2,8 @@
 
 | Page | Original Source | Link to Live | Assignee | Status |
 | ---- | --------------- | ------------ | -------- | ------ |
-| [datasets*](https://github.com/agiorguk/gemini/blob/dev/docs/datasets.adoc)  | [pending/june2021](https://github.com/agiorguk/gemini/blob/main/pending/june2021/datasets.htm) | [1062-gemini-datasets-and-data-series](https://www.agi.org.uk/gemini/40-gemini/1062-gemini-datasets-and-data-series) | Jo ||
-| [services*](https://github.com/agiorguk/gemini/blob/dev/docs/services.adoc) | [pending/june2021](https://github.com/agiorguk/gemini/blob/main/pending/june2021/services.htm) | [1063-gemini-services](https://www.agi.org.uk/gemini/40-gemini/1063-gemini-services) | Jo | |
+| [datasets*](https://github.com/agiorguk/gemini/blob/dev/docs/datasets.adoc)  | [pending/june2021](https://github.com/agiorguk/gemini/blob/main/pending/june2021/datasets.htm) | [1062-gemini-datasets-and-data-series](https://www.agi.org.uk/gemini/40-gemini/1062-gemini-datasets-and-data-series) | Jo |checking changes from June 2021 are included|
+| [services*](https://github.com/agiorguk/gemini/blob/dev/docs/services.adoc) | [pending/june2021](https://github.com/agiorguk/gemini/blob/main/pending/june2021/services.htm) | [1063-gemini-services](https://www.agi.org.uk/gemini/40-gemini/1063-gemini-services) | Jo | checking changes from June 2021 are included|
 | [1037-uk-gemini-standard-and-inspire-implementing-rules](https://github.com/agiorguk/gemini/blob/dev/docs/1037-uk-gemini-standard-and-inspire-implementing-rules.asciidoc) | Source code for live page  | [1037-uk-gemini-standard-and-inspire-implementing-rules](https://www.agi.org.uk/gemini/40-gemini/1037-uk-gemini-standard-and-inspire-implementing-rules/) | Jo ||
 | [1048-uk-gemini-encoding-guidance](https://github.com/agiorguk/gemini/blob/dev/docs/1048-uk-gemini-encoding-guidance.asciidoc) |  Source code for live page | [1048-uk-gemini-encoding-guidance](https://www.agi.org.uk/gemini/40-gemini/1048-uk-gemini-encoding-guidance/) | Peter | complete |
 | [1049-metadata-guidelines-for-geospatial-data-resources-part-2](https://github.com/agiorguk/gemini/blob/dev/docs/1049-metadata-guidelines-for-geospatial-data-resources-part-2.asciidoc) | Source code for live page | [1049-metadata-guidelines-for-geospatial-data-resources-part-2](https://www.agi.org.uk/40-gemini/1049-metadata-guidelines-for-geospatial-data-resources-part-2) | Peter | complete |
@@ -12,7 +12,7 @@
 | [1053-common-metadata-errors-uk-location-discovery-metadata-service](https://github.com/agiorguk/gemini/blob/dev/docs/1053-common-metadata-errors-uk-location-discovery-metadata-service.asciidoc) | Source code for live page  | [1053-common-metadata-errors-uk-location-discovery-metadata-service](https://www.agi.org.uk/40-gemini/1053-common-metadata-errors-uk-location-discovery-metadata-service) |
 | [1054-operational-guide](https://github.com/agiorguk/gemini/blob/dev/docs/1054-operational-guide.asciidoc) |  Source code for live page | [1054-operational-guide](https://www.agi.org.uk/gemini/40-gemini/1054-operational-guide/) |
 | [1055-uk-gemini-major-changes-since-1-0](https://github.com/agiorguk/gemini/blob/dev/docs/1055-uk-gemini-major-changes-since-1-0.asciidoc) |  Source code for live page | [1055-uk-gemini-major-changes-since-1-0](https://www.agi.org.uk/40-gemini/1055-uk-gemini-major-changes-since-1-0)
-| [1056-glossary](https://github.com/agiorguk/gemini/blob/dev/docs/1056-glossary.asciidoc) | Source code for live page  | [1056-glossary](https://www.agi.org.uk/40-gemini/1056-glossary) |
+| [1056-glossary](https://github.com/agiorguk/gemini/blob/dev/docs/1056-glossary.asciidoc) | Source code for live page  | [1056-glossary](https://www.agi.org.uk/40-gemini/1056-glossary) | Jo | in progress |
 | 1046-xml-element-order | _linked from 1048_ |  |
 | 1250-element-summary | _linked from 1049 & 1051_ | |
 
