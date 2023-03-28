@@ -13,7 +13,7 @@
 | [1054-operational-guide](https://github.com/agiorguk/gemini/blob/dev/docs/1054-operational-guide.asciidoc) |  Source code for live page | [1054-operational-guide](https://www.agi.org.uk/gemini/40-gemini/1054-operational-guide/) |
 | [1055-uk-gemini-major-changes-since-1-0](https://github.com/agiorguk/gemini/blob/dev/docs/1055-uk-gemini-major-changes-since-1-0.asciidoc) |  Source code for live page | [1055-uk-gemini-major-changes-since-1-0](https://www.agi.org.uk/40-gemini/1055-uk-gemini-major-changes-since-1-0) | Jo | complete |
 | [1056-glossary](https://github.com/agiorguk/gemini/blob/dev/docs/1056-glossary.asciidoc) | Source code for live page  | [1056-glossary](https://www.agi.org.uk/40-gemini/1056-glossary) | Jo | complete |
-| 1046-xml-element-order | _linked from 1048_ |  |
+| 1046-xml-element-order | _linked from 1048_ | [1046-xml-element-order](https://www.agi.org.uk/gemini/40-gemini/1046-xml-element-order/) |
 | 1250-element-summary | _linked from 1037, 1049 & 1051_ | |
 
 * The June 2021 changes seem to include everything from [the With AGI to publish card](https://github.com/agiorguk/gemini/projects/1#column-15122919) and potentially some or all of [the Pending release card](https://github.com/agiorguk/gemini/projects/1#column-13764278) in the [GEMINI issue handling project](https://github.com/agiorguk/gemini/projects/1) (to be confirmed as part of checking)
