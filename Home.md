@@ -1,6 +1,66 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2023-10-04
+Present: Jo Cook, Peter Parslow, Colm Walsh, James Reid, James Passmore, Rob Walker, Edd Lewis
+
+### Prelims:
+* The work to move the Gemini documentation to GitHub is now complete. Links from the AGI website forward to GitHub. We can now move forward with addressing the issues that are outstanding in the project. Yay!
+
+### [With AGI to Publish](https://github.com/agiorguk/gemini/projects/1#column-13597019)
+* All items in this board are to be reviewed since they may well have been included in the version that is now live. Those that have been included in the live site can be closed or moved to a review column
+* This board can then be closed or renamed as needed
+
+ACTION: 
+* Peter to review
+
+### [Pending Release](https://github.com/agiorguk/gemini/projects/1#column-13764278)
+* All issues in this board need an editorial check (as above)
+
+ACTION: 
+* Peter to review (I think...)
+
+### [2020-28 Spatial resolution preferred over Equivalent scale (Sean Gaffney, October 2020)](https://github.com/agiorguk/gemini/issues/15)
+* As per the discussion on the issue this is a breaking change (sort of) but the impact could be lessened by moving the new rule into the supplemental schematron where it should be handled as a report rather than a validation failure.
+* Guidance to be strengthened as per discussion
+
+ACTION: 
+* James P to run his new schematron rule over all the DGU records to see if it does impact on any of them
+* Move issue to "To Implement" board
+
+### [2020-13 Text for guidance on use of service metadata elements (from Sean, April 2020)#3 ](https://github.com/agiorguk/gemini/issues/3)
+* Sean worked through all the issues he could find- these need converting into separate issues. This issue can then be closed.
+
+ACTION:
+* Jo to convert
+
+### [2020-25 Conformity specification date (INSPIRE Validator; Peter) #12 ](https://github.com/agiorguk/gemini/issues/12)
+
+ACTION:
+* Peter to review
+
+### [ Metadata for services: keyword encoding guidance example for INSPIRE Part D.4 uses character string when INSPIRE recommend gmx:anchor #29 ](https://github.com/agiorguk/gemini/issues/29)
+* This is a recommendation that should be strengthened after more recent best practice guidance, though it can't be validated.
+* The encoding examples and guidance need updating
+
+ACTION:
+* Jo to ensure Colm has edit access
+* Jo to fix existing table formatting issue
+* Colm to update guidance
+
+### [ Request to register an additional GEMINI profile #30 ](https://github.com/agiorguk/gemini/issues/30)
+* The actual request (to register the Ordnance Survey metadata profile) is no longer needed, but some guidance on extensions to Gemini should be provided since it has been included in the UK Geospatial Data Standards Register
+* Some guidance text could probably be added to https://agiorguk.github.io/gemini/1037-uk-gemini-standard-and-inspire-implementing-rules.html or to https://www.agi.org.uk/uk-gemini/
+
+ACTION:
+* Jo to close this issue and create one that's more fitting
+* Colm to come up with draft text
+
+### General:
+* Jo to make today's meeting a monthly recurring meeting
+* Jo to write up these meeting notes
+
+
 ## 2022-11-29
 Present: Jo Cook, Peter Parslow, Colm Walsh, James Reid, Edd Lewis, Simon Roberts 
 
