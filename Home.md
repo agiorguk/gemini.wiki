@@ -45,7 +45,7 @@ ACTION:
 
 ACTION:
 * Jo to ensure Colm has edit access
-* Jo to fix existing table formatting issue
+* Jo to fix existing table formatting issue (fixed locally but looks different in live and dev!)
 * Colm to update guidance
 
 ### [ Request to register an additional GEMINI profile #30 ](https://github.com/agiorguk/gemini/issues/30)
