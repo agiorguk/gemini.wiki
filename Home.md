@@ -1,6 +1,55 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2023-11-01
+Present: Jo Cook, Peter Parslow, Rob Walker, James Reid, James Passmore
+
+[2020-28 Spatial resolution preferred over Equivalent scale (Sean Gaffney, October 2020)](https://github.com/agiorguk/gemini/issues/15)
+* James encountered an issue with the DGU CSW endpoint so was unable to test this (which may have since been fixed)
+* If not, Jo to send SSDI CSW to James for testing
+
+[2020-13 Text for guidance on use of service metadata elements (from Sean, April 2020)#3 ](https://github.com/agiorguk/gemini/issues/3)
+* Jo created new issues but forgot to add them to the project so she will do that
+
+[2020-25 Conformity specification date (INSPIRE Validator; Peter)](https://github.com/agiorguk/gemini/issues/12)
+* Peter to do a PR
+
+[Metadata for services: keyword encoding guidance example for INSPIRE Part D.4 uses character string when INSPIRE recommend gmx:anchor](https://github.com/agiorguk/gemini/issues/29)
+* Peter to do a PR
+
+[Request to register an additional GEMINI profile](https://github.com/agiorguk/gemini/issues/30)
+* Initial issue is out of date
+* Jo to close and create new guidance issue- actually Jo edited the title to keep the discussion
+
+[2020-31 ISO 19139 Code list locations](https://github.com/agiorguk/gemini/issues/18)
+* Peter to do a PR
+
+[How to manage & publish GEMINI pages](https://github.com/agiorguk/gemini/issues/64)
+* Jo to add link to the documentation for publishing and get someone new (eg who hasn't already made some changes) to review
+
+[Document (and possible change) the GEMINI versioning/release rules](https://github.com/agiorguk/gemini/issues/27)
+* Jo to reword Principle 3
+
+[2020-29 Some need to provide author names not roles (Graham Parton, Science and Technology Facilities Council / Rutherford Appleton)](https://github.com/agiorguk/gemini/issues/16)
+* James P to do some new guidance on use of personal names vs role names in contact or point of contact
+
+[2020-30 Limitations on public access should reference the UK Regulations for allowable reasons, not just the EC Directive (John Dixon, Defra)](https://github.com/agiorguk/gemini/issues/17)
+* Peter to produce a new page showing UK Regulations, plus link to it from the element guidance
+
+[2021-03 Spatial reference system should not be required for Service records (Peter Parslow, Feb 2021)](https://github.com/agiorguk/gemini/issues/21)
+* This requires a guidance change plus a check in the optional schematron
+
+AOB:
+Move to meetings every 2 months (therefore cancelling December meeting)
+
+
+
+
+
+
+
+
+
 ## 2023-10-04
 Present: Jo Cook, Peter Parslow, Colm Walsh, James Reid, James Passmore, Rob Walker, Edd Lewis
 
