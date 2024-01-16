@@ -1,10 +1,15 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
-## 2023-11-01
+## 2024-01-10
 Present: Jo Cook, Peter Parslow, Rob Walker, Colm Walsh
 
 ### Issues Closed
+
+[ DD3 R1 Introduce GEMINI in the context of wider principles #31 ](https://github.com/agiorguk/gemini/issues/31)
+* A new intro page has been written and published to live (https://agiorguk.github.io/gemini/1037-uk-gemini-introduction.html) and the link from the main AGI website (https://www.agi.org.uk/uk-gemini/) now points to that page
+
+### Issues Updated
 
 [ 2020-25 Conformity specification date (INSPIRE Validator; Peter) #12 ](https://github.com/agiorguk/gemini/issues/12)
 * Moved to *to implement*
@@ -18,22 +23,11 @@ Present: Jo Cook, Peter Parslow, Rob Walker, Colm Walsh
 [ Metadata for services: keyword encoding guidance example for INSPIRE Part D.4 uses character string when INSPIRE recommend gmx:anchor #29 ](https://github.com/agiorguk/gemini/issues/29)
 * This issue has been published to dev and awaits publication to live
 
-[ DD3 R1 Introduce GEMINI in the context of wider principles #31 ](https://github.com/agiorguk/gemini/issues/31)
-* A new intro page has been written and published to live (https://agiorguk.github.io/gemini/1037-uk-gemini-introduction.html) and the link from the main AGI website (https://www.agi.org.uk/uk-gemini/) now points to that page
-
-[ DD3 R14 Alternative title: guidance #50 ](https://github.com/agiorguk/gemini/issues/50)
-* This issue has been published to dev and awaits publication to live
-
-### Issues Updated
-
-
-
 [ Improve guidance on use of and registering additional GEMINI profiles (was Request to register an additional GEMINI profile) #30 ](https://github.com/agiorguk/gemini/issues/30)
 * Moved to *for review*
 
-
-## 2023-11-01
-Present: Jo Cook, Peter Parslow, Rob Walker, James Reid, James Passmore
+[ DD3 R14 Alternative title: guidance #50 ](https://github.com/agiorguk/gemini/issues/50)
+* This issue has been published to dev and awaits publication to live
 
 ## 2023-11-01
 Present: Jo Cook, Peter Parslow, Rob Walker, James Reid, James Passmore
