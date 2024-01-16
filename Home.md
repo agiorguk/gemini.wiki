@@ -2,6 +2,40 @@
 from March 2021 onwards
 
 ## 2023-11-01
+Present: Jo Cook, Peter Parslow, Rob Walker, Colm Walsh
+
+### Issues Closed
+
+[ 2020-25 Conformity specification date (INSPIRE Validator; Peter) #12 ](https://github.com/agiorguk/gemini/issues/12)
+* Moved to *to implement*
+* @archaeogeek to change guidance point 1 to "shall" rather than "must" and remove references to services
+* @archaeogeek also to review services guidance
+
+[ Spatial reference system: encoding example with authority - is this still valid? #28 ](https://github.com/agiorguk/gemini/issues/28)
+* Moved to *to implement*
+* @archaeogeek to change description for example three in https://agiorguk.github.io/gemini/1062-gemini-datasets-and-data-series.html#17 to "Example Three - encoding example with ISO 19115 authority, as generally described [Extended metadata/additional elements](https://www.agi.org.uk/gemini/40-gemini/1051-uk-gemini-v2-2-specification-for-discovery-metadata-for-geospatial-resources/#extended)"
+
+[ Metadata for services: keyword encoding guidance example for INSPIRE Part D.4 uses character string when INSPIRE recommend gmx:anchor #29 ](https://github.com/agiorguk/gemini/issues/29)
+* This issue has been published to dev and awaits publication to live
+
+[ DD3 R1 Introduce GEMINI in the context of wider principles #31 ](https://github.com/agiorguk/gemini/issues/31)
+* A new intro page has been written and published to live (https://agiorguk.github.io/gemini/1037-uk-gemini-introduction.html) and the link from the main AGI website (https://www.agi.org.uk/uk-gemini/) now points to that page
+
+[ DD3 R14 Alternative title: guidance #50 ](https://github.com/agiorguk/gemini/issues/50)
+* This issue has been published to dev and awaits publication to live
+
+### Issues Updated
+
+
+
+[ Improve guidance on use of and registering additional GEMINI profiles (was Request to register an additional GEMINI profile) #30 ](https://github.com/agiorguk/gemini/issues/30)
+* Moved to *for review*
+
+
+## 2023-11-01
+Present: Jo Cook, Peter Parslow, Rob Walker, James Reid, James Passmore
+
+## 2023-11-01
 Present: Jo Cook, Peter Parslow, Rob Walker, James Reid, James Passmore
 
 [2020-28 Spatial resolution preferred over Equivalent scale (Sean Gaffney, October 2020)](https://github.com/agiorguk/gemini/issues/15)
