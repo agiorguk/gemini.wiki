@@ -16,7 +16,7 @@ The file structure within the docs folder is as follows:
 
 ## Specifics on datasets and services
 
-These are built from the individual files in the partials folder using the `include::` directive. Where content differs between datasets and services, an asciidoctor conditional pre-processor is used to determine which content to use, based on the directive `ifdef::variant-dataset[]` or `ifdef::variant-service[]` and the corresponding processing attribute `-a variant-dataset` or `-a variant-service`.
+These are built from the individual files in the partials folder using the `include::` directive. Where content differs between datasets and services, an asciidoctor tag is used to determine which content to use, eg `# tag::dataset[]` or `# tag::service[]`.
 
 # How to Update
 
@@ -32,7 +32,7 @@ There are two approaches to updating the documentation, depending on whether you
 
 Clone this repository and switch (checkout) the dev branch. Navigate to the docs folder and make your changes. Save your file and preview your changes by running the following docker command, which will generate the dataset version of the html:
 ```
-docker run --rm -v $(pwd):/documents/ asciidoctor/docker-asciidoctor asciidoctor -a docinfo1 -a stylesheet=./assets/gemini.css -a variant-dataset *.adoc
+docker run --rm -v $(pwd):/documents/ asciidoctor/docker-asciidoctor asciidoctor -a docinfo1 -T templates -E slim '*.asciidoc' '*.adoc'
 ```
 
 Note that the first time you run this command it will take a while because it will need to download the asciidoctor docker container. Subsequent runs will be much quicker. Note also that any problems (such as syntax errors) will be output to your command line.
