@@ -1,6 +1,11 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2024-03-13
+Present: Jo Cook, Rob Walker, Michael Tink
+
+No issues changed- we just introduced Michael to the project and described how things work
+
 ## 2024-01-10
 Present: Jo Cook, Peter Parslow, Rob Walker, Colm Walsh
 
