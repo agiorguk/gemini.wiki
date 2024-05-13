@@ -1,6 +1,22 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2024-05-01
+Present: Jo Cook, Peter Parslow, Colm Walsh, James Passmore, James Reid
+Apologies: Michael Tink
+
+### Issues Updated
+
+* [DD3 R7. Where possible, add Schema.org “corresponding element” entries to GEMINI elements #41](https://github.com/agiorguk/gemini/issues/41) @PeterParslow to update table, then @archaeogeek to update elements with equivalent mappings, also publish this table as guidance. Issue moved from To do to In Progress
+* [(an attendee Geospatial Commission Data Discovery project workshop 28 Nov 2020) Suggestion we explicitly default the metadata to CC-0 (or equivalent) #26](https://github.com/agiorguk/gemini/issues/26) This might be better as guidance rather than an explicit instruction. Assigning to **James Passmore** with assistance from **Peter Parslow** to create initial page
+* [2021-02 Query about multiplicity of Limitations on Public Access/Use Constraints (Sean Gaffney, MEDIN)](https://github.com/agiorguk/gemini/issues/20) Better examples of different otherconstraints elements are required! **Everyone** to add examples so we can discuss and pick the most representative
+* [Discussion to clarify interpretation of Limitations on Public Access and Use Constraints #61](https://github.com/agiorguk/gemini/issues/61) **Jo Cook** to have a go at an initial form of words for the guidance to take into account both this issue and https://github.com/agiorguk/gemini/issues/17. An example encoding will be needed too
+
+### Release of Updates to Live Site
+
+[https://github.com/agiorguk/gemini/pull/148](https://github.com/agiorguk/gemini/pull/148) represents changes made to the dev site and branch since November 2023 that can now be published to the Live site. Peter Parslow has reviewed and approved this and updated the Change Log summary. **(Merged 2024-05-13)**
+
+
 ## 2024-03-13
 Present: Jo Cook, Rob Walker, Michael Tink
 
