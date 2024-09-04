@@ -15,7 +15,7 @@ We clarified the actions on a couple of long-standing issues then focused on the
 * Issues [61](https://github.com/agiorguk/gemini/issues/61) and [17](https://github.com/agiorguk/gemini/issues/17) have an agreed text and are therefore moved to "to implement"
 * Issue [96](https://github.com/agiorguk/gemini/issues/96) is now merged and therefore moved to "completed"
 * Jo to check that issues in "completed" are actually in live and can therefore be closed
-* Issue [6](https://github.com/agiorguk/gemini/issues/6) has been resolved while resolving other issues so has been closed
+* Issue [6](https://github.com/agiorguk/gemini/issues/6) has been resolved while resolving other issues so has been closed and removed from the project
 * Issue [21](https://github.com/agiorguk/gemini/issues/21) needs input from James Passmore so has been parked
 * Issue [59](https://github.com/agiorguk/gemini/issues/59)- guidance on using DOI as a resource identifier to be strengthened
 * Issues [104](https://github.com/agiorguk/gemini/issues/104), [64](https://github.com/agiorguk/gemini/issues/64) and [82](https://github.com/agiorguk/gemini/issues/82) are confirmed as resolved and therefore closed
