@@ -3,7 +3,14 @@ from March 2021 onwards
 
 ## 2024-09-04
 Present: Jo Cook, Peter Parslow, James Reid, Edd Lewis
+
 Apologies: Colm Walsh
+
+### Overview
+
+We clarified the actions on a couple of long-standing issues then focused on the issues marked as "to review" in the [project](https://github.com/orgs/agiorguk/projects/1). Several issues were confirmed as resolved, often as part of work on other issues. 
+
+### Details
 
 * Issues [61](https://github.com/agiorguk/gemini/issues/61) and [17](https://github.com/agiorguk/gemini/issues/17) have an agreed text and are therefore moved to "to implement"
 * Issue [96](https://github.com/agiorguk/gemini/issues/96) is now merged and therefore moved to "completed"
