@@ -5,14 +5,14 @@ from March 2021 onwards
 Present: Jo Cook, Peter Parslow, James Reid, Edd Lewis
 Apologies: Colm Walsh
 
-Issues 61 and 17 have an agreed text and are therefore moved to "to implement"
-Issue 96 is now merged and therefore moved to "completed"
-Jo to check that issues in "completed" are actually in live and can therefore be closed
-Issue 6 has been resolved while resolving other issues so has been closed
-Issue 21 needs input from James Passmore so has been parked
-Issue 59- guidance on using DOI as a resource identifier to be strengthened
-Issues 104, 64 and 82 are confirmed as resolved and therefore closed
-For Issue 26 the way forward was agreed but from an implementer's perspective it will imply some development work (though it's non-breaking) so it has been tagged as a release issue
+* Issues 61 and 17 have an agreed text and are therefore moved to "to implement"
+* Issue 96 is now merged and therefore moved to "completed"
+* Jo to check that issues in "completed" are actually in live and can therefore be closed
+* Issue 6 has been resolved while resolving other issues so has been closed
+* Issue 21 needs input from James Passmore so has been parked
+* Issue 59- guidance on using DOI as a resource identifier to be strengthened
+* Issues 104, 64 and 82 are confirmed as resolved and therefore closed
+* For Issue 26 the way forward was agreed but from an implementer's perspective it will imply some development work (though it's non-breaking) so it has been tagged as a release issue
 
 ## 2024-07-03
 Present: Jo Cook, Peter Parslow, James Passmore
