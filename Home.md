@@ -1,6 +1,22 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2025-01-22
+Present: Jo Cook, Peter Parslow, James Rapaport, Rob Walker, Colm Walsh
+
+### Overview
+We progressed a number of issues, concentrating on those in the "PR merged to Dev" (all covered) and "For review" columns. Some we recognised had gone live and could be closed. Others we agreed should go live, and renamed the "final" column "To go live". Some were pushed back to "In progress" or "To do".
+
+### Details
+
+* https://github.com/agiorguk/gemini/issues/118 close as not to be implemented
+* https://github.com/agiorguk/gemini/issues/119 close as not to be implemented
+* https://github.com/agiorguk/gemini/issues/5 close as already live
+* https://github.com/agiorguk/gemini/issues/77 see discussion documented in comment; revert to "In progress"
+* https://github.com/agiorguk/gemini/issues/115 discuss & agree; more to 'to implement' but check that doing so doesn't break #122
+* https://github.com/agiorguk/gemini/issues/122 move to "PR merged to Dev", not "to go live" because part will be supeceded by #115
+* https://github.com/agiorguk/gemini/issues/116 see discussion documented in comment; revert to "In progress"
+
 ## 2024-09-04
 Present: Jo Cook, Peter Parslow, James Reid, Edd Lewis
 
