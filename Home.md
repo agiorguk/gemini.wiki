@@ -2,7 +2,7 @@
 from March 2021 onwards
 
 ## 2025-01-22
-Present: Jo Cook, Peter Parslow, James Rapaport, Rob Walker, Colm Walsh
+Present: Jo Cook, Peter Parslow, James Passmore, Rob Walker, Colm Walsh
 
 ### Overview
 We progressed a number of issues, concentrating on those in the "PR merged to Dev" (all covered) and "For review" columns. Some we recognised had gone live and could be closed. Others we agreed should go live, and renamed the "final" column "To go live". Some were pushed back to "In progress" or "To do".
