@@ -1,6 +1,17 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2025-03-05
+
+Present: Jo Cook, James Passmore, James Reed
+
+* We verified that PR https://github.com/agiorguk/gemini/pull/181 had indeed fixed all the referenced issues on the live site- all issues closed and removed from project https://github.com/orgs/agiorguk/projects/1/views/1
+* For https://github.com/agiorguk/gemini/issues/15 the consensus was that since a representative sample of records have been found to use both `spatial resolution` and `equivalent scale`, that enforcing the use of one OR the other would be counter-productive. The "strong recommendation" to use one, and in preference to use `spatial resolution`, should be added to the Gemini Supplemental Schematron.
+* For https://github.com/agiorguk/gemini/issues/4 we discussed the possible use-cases for negative dates and settled on a potential (non-breaking) guidance change
+* https://github.com/agiorguk/gemini/issues/77 further tests are needed to establish whether the proposed change affects existing a significant number of records or not- prior to a decision on whether to push it to a new release of Gemini
+* https://github.com/agiorguk/gemini/issues/29- there was general agreement on making the use of `gmx:anchor` in  keyword citations rather than `gco:characterString`- but as a recommendation rather than a requirement. This involves a minor change in the guidance (changing from "shall" to "should"). Further work is needed to finalise the encoding examples.
+
+
 ## 2025-01-22
 Present: Jo Cook, Peter Parslow, James Passmore, Rob Walker, Colm Walsh
 
