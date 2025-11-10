@@ -1,6 +1,19 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2025-11-05
+
+Present: Jo Cook, James Passmore, Peter Parslow
+
+* https://github.com/agiorguk/gemini/issues/15 was actioned and fixed in commit https://github.com/agiorguk/gemini-schematron/commit/d33009e0f72e169910ce86b4dedfad8ba4694820 but it needs double-checking before closing
+* https://github.com/agiorguk/gemini/issues/26 it was agreed that a new element (optional and hence non-breaking) is required to hold the Metadata License Constraint. This requires a new task with associated sub-issues for updating the guidance, templates or snippets and so on.
+* https://github.com/agiorguk/gemini/issues/21 (SRS for services) will be a breaking change. It will be required for some types of service. Initially we will add a "heads up" warning to the supplemental schematron to advise of this. The actual change will be implemented in a future release.
+* https://github.com/agiorguk/gemini/issues/160 (date-time in fractions of a second, and including time-zones). It was established that neither fractions of a second or time-zones in date-time elements cause invalid records in either Gemini or data.gov.uk, and there is a practical use-case for both. Examples of the format and additional guidance to be added.
+* https://github.com/agiorguk/gemini/issues/121 and https://github.com/agiorguk/gemini/issues/115 are to be resolved by changing "data" to "data resource" throughout the documentation. This is not, however, a blanket change and therefore each instance needs to be checked on a case-by-case basis.
+* https://github.com/agiorguk/gemini/issues/80 (proper forms of resource locator). Correct text for the guidance was identified and the elements where it needs to be changed.
+* General: A new project has been created to store issues that have been identified as breaking changes. See https://github.com/orgs/agiorguk/projects/2. Issues https://github.com/agiorguk/gemini/issues/15 and https://github.com/agiorguk/gemini/issues/21 have been added, and removed from the general working project.
+* General: New Chair required! Jo Cook wishes to step down from handling meeting organisation due to a job change. All members to ask around to try and find a replacement.
+
 ## 2025-03-05
 
 Present: Jo Cook, James Passmore, James Reed
