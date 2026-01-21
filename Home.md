@@ -1,6 +1,35 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2026-01-21
+Present: Jo Cook, Peter Parslow, Colm Welsh, James Reid, Edward Lewis, Elena Robu
+
+### Overview
+
+Introduction of a new member- Elena Robu. Issues with "To Implement" and "To Review" have been discussed and updated or, where relevant, closed, as detailed below.
+
+### Issues reviewed:
+
+**To Implement:**
+* https://github.com/agiorguk/gemini/issues/46 - Elena to check in GeoNetwork if a keyword type would be accepted. BGS example record of using this: https://metadata.bgs.ac.uk/geonetwork/srv/eng/catalog.search#/metadata/1c448726-43a2-3c7f-e063-0937940a7874. Item moved to "For Review"
+
+**For Review:**
+* https://github.com/agiorguk/gemini/issues/50 - Jo to make the suggested change.
+
+* https://github.com/agiorguk/gemini/issues/68 - no Gemini change required. Issue closed.
+
+* https://github.com/agiorguk/gemini/issues/107 - Elena to remove links from the pages that mention the old content and create an "archive" folder to keep it.
+
+* https://github.com/agiorguk/gemini/issues/20 - Elena to check for an example
+
+* https://github.com/agiorguk/gemini/issues/26 - leave as is for the time being. Jo to take some time to review the necessary set of tasks for implementing this. It should be included as an optional element, with a default value.
+
+* https://github.com/agiorguk/gemini/issues/29 - outstanding action on Jo. issue re-assigned from Peter to Jo.
+
+* https://github.com/agiorguk/gemini/issues/30 - outstanding action on Colm.
+
+Next meeting: 4th March 2026
+
 ## 2025-11-05
 
 Present: Jo Cook, James Passmore, Peter Parslow
