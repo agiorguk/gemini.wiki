@@ -8,7 +8,7 @@ Present: Jo Cook, Peter Parslow, Colm Welsh, James Reid, Edward Lewis, Elena Rob
 
 Introduction of a new member- Elena Robu. Issues with "To Implement" and "To Review" have been discussed and updated or, where relevant, closed, as detailed below.
 
-### Issues reviewed:
+### Issues reviewed
 
 **To Implement:**
 * https://github.com/agiorguk/gemini/issues/46 - Elena to check in GeoNetwork if a keyword type would be accepted. BGS example record of using this: https://metadata.bgs.ac.uk/geonetwork/srv/eng/catalog.search#/metadata/1c448726-43a2-3c7f-e063-0937940a7874. Item moved to "For Review"
