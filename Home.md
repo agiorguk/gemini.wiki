@@ -6,7 +6,7 @@ Present: Jo Cook, Peter Parslow, Colm Welsh, James Reid, Edward Lewis, Elena Rob
 
 ### Overview
 
-Introduction of a new member- Elena Robu. Issues with "To Implement" and "To Review" have been discussed and updated or, where relevant, closed, as detailed below.
+Introduction of a new member- Elena Robu. Issues with "To Implement" and "To Review" status have been discussed and updated or, where relevant, closed, as detailed below.
 
 ### Issues reviewed
 
