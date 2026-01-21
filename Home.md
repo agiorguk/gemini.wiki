@@ -15,17 +15,11 @@ Introduction of a new member- Elena Robu. Issues with "To Implement" and "To Rev
 
 **For Review:**
 * https://github.com/agiorguk/gemini/issues/50 - Jo to make the suggested change.
-
 * https://github.com/agiorguk/gemini/issues/68 - no Gemini change required. Issue closed.
-
 * https://github.com/agiorguk/gemini/issues/107 - Elena to remove links from the pages that mention the old content and create an "archive" folder to keep it.
-
 * https://github.com/agiorguk/gemini/issues/20 - Elena to check for an example
-
 * https://github.com/agiorguk/gemini/issues/26 - leave as is for the time being. Jo to take some time to review the necessary set of tasks for implementing this. It should be included as an optional element, with a default value.
-
 * https://github.com/agiorguk/gemini/issues/29 - outstanding action on Jo. issue re-assigned from Peter to Jo.
-
 * https://github.com/agiorguk/gemini/issues/30 - outstanding action on Colm.
 
 Next meeting: 4th March 2026
