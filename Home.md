@@ -1,6 +1,30 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2026-03-04
+Attendees: Elena Robu, Jo Cook, Peter Parslow, James Passmore, James Reid, Colm Welsh
+
+### General discussion points
+
+* INSPIRE changes: 
+  * committee discussion on recently announced changes
+
+* AGI URLs:
+  * Jo is in conversation with the AGI to address broken links to GEMINI-related pages
+  * Jo to check if GitHub pages are indexable by search engines
+
+### Issues reviewed
+
+**For Review:**
+* [#20](https://github.com/agiorguk/gemini/issues/20): James to have a look and open a PR to add encoding examples to the documentation
+* [#121](https://github.com/agiorguk/gemini/issues/121): Jo to update Purpose and Meaning and Guidance statements in the services section
+* [#46](https://github.com/agiorguk/gemini/issues/46): Peter to update the guidance with the encoding examples and an additional optional value in the domain
+
+**To go live:**
+* changes to be reviewed and a comment to be addressed to Jo to put live
+
+Next meeting: 06 May 2026
+
 ## 2026-01-21
 Present: Jo Cook, Peter Parslow, Colm Welsh, James Reid, Edward Lewis, Elena Robu
 
