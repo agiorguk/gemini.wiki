@@ -1,6 +1,18 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2026-05-06
+Attendees: Elena Robu, Peter Parslow
+
+* Reviewed open issues: 
+  * https://github.com/agiorguk/gemini/issues/33, 
+  * https://github.com/agiorguk/gemini/issues/35,
+  * https://github.com/agiorguk/gemini/issues/41,
+  * https://github.com/agiorguk/gemini/issues/26,
+  * https://github.com/agiorguk/gemini/issues/107
+
+Next meeting: 01 July 2026
+
 ## 2026-03-04
 Attendees: Elena Robu, Jo Cook, Peter Parslow, James Passmore, James Reid, Colm Welsh
 
