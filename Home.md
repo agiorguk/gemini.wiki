@@ -1,6 +1,32 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2026-07-01
+Attendees: Jo Cook, Rob Walker, Elena Robu, Colm Walsh
+
+### Issues reviewed
+
+**For Review:**
+* #20 - James not here, not discussed
+* #26 - will be included in the next minor release
+* #29 - to be discussed at a future meeting in Peter P.'s presence
+* #30 - Colm to take this to MEDIN and check for the appropriate email address to be added to the suggested text
+* #33 - change to guidance will be made to recommend the codelist suggested by Peter P.
+* #35 - confirmed to be closed
+* #41 - wait until DCAT mapping consultation period finishes
+* #45 - will be included in the next minor release
+* #59 - Ed not present to review
+* #81 - confirmed to be closed, Elena to open a new issue for updating the Operational Guide section of the guidance -  https://agiorguk.github.io/gemini/1054-operational-guide.html to include the Astun CSV import
+* #121 - Jo to progress
+* #170 - not clear whether the diagram answers the original question, to discuss at the next meeting
+
+### Actions
+* Jo to create a project for minor releases and include issues identified as candidates
+* Elena to open a new issue for updating the Operational Guide section of the guidance -  https://agiorguk.github.io/gemini/1054-operational-guide.html to include the Astun CSV import
+
+Next meeting: 02 Sept 2026
+
+
 ## 2026-05-06
 Attendees: Elena Robu, Peter Parslow
 
