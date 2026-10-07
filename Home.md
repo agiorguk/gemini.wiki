@@ -1,6 +1,19 @@
 # GEMINI Working Group meeting notes & actions
 from March 2021 onwards
 
+## 2026-10-07
+Attendees: Jo Cook, Elena Robu, Colm Walsh, James Passmore
+
+* Jo is stepping down from the Chair position - a replacement is needed
+* AGI needs to be contacted - Jo to email AGI and include the active members of the group
+* Jo to check on the GitHub workflow and email Elena, James and Colm information on access and know-how
+
+### Actions
+
+* Jo to email AGI and include the active members of the group
+* Jo to check on the GitHub workflow and email Elena, James and Colm information on access and know-how
+
+
 ## 2026-07-01
 Attendees: Jo Cook, Rob Walker, Elena Robu, Colm Walsh
 
